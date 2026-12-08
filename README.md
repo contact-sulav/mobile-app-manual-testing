@@ -4,8 +4,6 @@
 
 This repository presents a sample of my hands-on manual QA work on the ConnQ mobile application. It includes test cases, execution outcomes, a defect register, and a test summary.
 
-> **Publication note:** Share this project publicly only if you have permission to disclose the assessment/application name and testing findings. Remove or replace confidential information, personal data, credentials, and private screenshots before publishing. The sample test data in this repository has been anonymized.
-
 ## Project: ConnQ Mobile Application
 
 - **Application version:** 1.0.5
